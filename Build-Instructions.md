@@ -5,8 +5,12 @@ This document provides information on how to build and execute the SoWin example
 
 # EmptyTest Example
 
-To build the _EmptyTest _example, use the "**Coin3d Examples.sln**" file found in the _build/msvc15_ directory. 
+To build the _EmptyTest_ example, use the "**Coin3dExamples.sln**" file found in the _build/msvc15_ directory. Select **Build** for the **EmptyTest** project.
 
 # HelloCone Example
 
+To build the _HelloCone_ example, use the "**Coin3dExamples.sln**" file found in the _build/msvc15_ directory. Select **Build** for the **HelloCone** project.
+
 # Teapot Example
+
+To build the _Teapot_ example, use the "**Coin3dExamples.sln**" file found in the _build/msvc15_ directory. Select **Build** for the **Teapot** project.
