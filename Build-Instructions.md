@@ -14,3 +14,10 @@ To build the _HelloCone_ example, use the "**Coin3dExamples.sln**" file found in
 # Teapot Example
 
 To build the _Teapot_ example, use the "**Coin3dExamples.sln**" file found in the _build/msvc15_ directory. Select **Build** for the **Teapot** project.
+
+## Runtime Execution
+
+To run the Teapot example, configure the Debugging Teapot Property Page to reference the correct "_Working Directory_". Also make sure the "_Environment_" **PATH** variable is set to "**%COINDIR%\bin;%PATH%**".
+
+For example:
+![Teapot runtime properties](https://github.com/magic-lantern-studio/mle-sowin-examples/blob/master/Teapot/doc/Teapot-runtime-properties-20240808.png)
