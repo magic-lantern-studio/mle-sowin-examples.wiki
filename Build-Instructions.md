@@ -7,7 +7,7 @@ This document provides information on how to build and execute the SoWin example
 
 To build the _EmptyTest_ example, use the "**Coin3dExamples.sln**" file found in the _build/msvc15_ directory. Select **Build** for the **EmptyTest** project.
 
-# Runtime Execution
+## EmptyTest Runtime Execution
 
 To run the EmptyTest example, configure the Debugging EmptyTest Property Page (in Visual Studio 2017) to reference the correct "_Working Directory_". Also make sure the "_Environment_" **PATH** variable is set to "**%COINDIR%\bin;%PATH%**".
 
@@ -18,7 +18,7 @@ For example:
 
 To build the _HelloCone_ example, use the "**Coin3dExamples.sln**" file found in the _build/msvc15_ directory. Select **Build** for the **HelloCone** project.
 
-# Runtime Execution
+## HelloCone Runtime Execution
 
 To run the HelloCone example, configure the Debugging HelloCone Property Page (in Visual Studio 2017) to reference the correct "_Working Directory_". Also make sure the "_Environment_" **PATH** variable is set to "**%COINDIR%\bin;%PATH%**".
 
@@ -29,7 +29,7 @@ For example:
 
 To build the _Teapot_ example, use the "**Coin3dExamples.sln**" file found in the _build/msvc15_ directory. Select **Build** for the **Teapot** project.
 
-## Runtime Execution
+## Teapot Runtime Execution
 
 To run the Teapot example, configure the Debugging Teapot Property Page (in Visual Studio 2017) to reference the correct "_Working Directory_". Also make sure the "_Environment_" **PATH** variable is set to "**%COINDIR%\bin;%PATH%**".
 
