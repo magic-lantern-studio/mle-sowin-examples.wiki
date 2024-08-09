@@ -1,4 +1,4 @@
-Welcome to the coin3d-sowin-examples wiki!
+Welcome to the mle-sowin-examples wiki!
 
 This project contains examples for using the SoWin toolkit for the Coin3D library. It depends on the following Open Source components:
 
