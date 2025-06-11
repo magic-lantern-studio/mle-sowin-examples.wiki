@@ -3,6 +3,10 @@ This document provides information on how to build and execute the SoWin example
 * HelloCone - A simple SoWin ExaminerViewer displaying a cone
 * Teapot - A simple SoWin ExaminerViewer displaying a teapot loaded from an Open Inventor file
 
+>[!Note]
+> Make sure that the **COINDIR** environment variable is set to the path where the Coin3D libraries have been installed.
+> Usually this is "_C:\Coin3D_".
+
 # EmptyTest Example
 
 To build the _EmptyTest_ example, use the "**Coin3dExamples.sln**" file found in the _build/msvc15_ directory. Select **Build** for the **EmptyTest** project.
